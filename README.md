@@ -1,9 +1,4 @@
-<<<<<<< HEAD
-# ISRO_Chandrayan2_Challenge
-ISRO: The Chandrayaan Moon Mapping Challenge at the Inter IIT Tech Meet 
-=======
-# ISRO Chandrayaan-2 Lunar Super-Resolution Challenge
-
+# ISRO: The Chandrayaan Moon Mapping Challenge at the Inter IIT Tech Meet 
 This repository presents our solution to the Moon Mapping challenge conducted during Inter IIT Tech Meet 11.0. The project explores deep-learning-based super-resolution of imagery from Chandrayaan-2, with a primary focus on enhancing Terrain Mapping Camera-2 (TMC-2) observations.
 
 Chandrayaan-2 was launched by ISRO on July 22, 2019. The TMC-2 instrument captures panchromatic lunar imagery in the 0.5–0.8 micron range at a nominal spatial resolution of 5 m. The Orbiter High Resolution Camera (OHRC) provides higher-resolution optical imagery used to support lunar mapping and scientific analysis.
@@ -95,17 +90,9 @@ The inference pipeline reads `.jpeg` images, divides each image into patches, su
 
 ### Loss Functions
 
-- **SRUN**
+- **SRUN**: The loss here is $\mathcal{L}_{SRUN} = \mathcal{L}_{content} + 0.1 \mathcal{L}_{evaluation}$
 
-  $$\mathcal{L}_{SRUN} =
-  \mathcal{L}_{content} +
-  0.1 \mathcal{L}_{evaluation}$$
-
-- **SORTN**
-
-  $$\mathcal{L}_{SORTN} =
-  \mathcal{L}_{cGAN} +
-  100 \mathcal{L}_{1}$$
+- **SORTN**: The loss here is $\mathcal{L}_{SORTN} = \mathcal{L}_{cGAN} + 100 \mathcal{L}_{1}$
 
   Here, $\mathcal{L}_{1}$ measures the difference between optical ground truth and the optical image generated from the TMC input.
 
