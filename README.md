@@ -90,9 +90,15 @@ The inference pipeline reads `.jpeg` images, divides each image into patches, su
 
 ### Loss Functions
 
-- **SRUN**: The loss here is $\mathcal{L}_{SRUN} = \mathcal{L}_{content} + 0.1 \mathcal{L}_{evaluation}$
+- **SRUN**: The loss here is 
+  $$
+  \mathcal{L}_{SRUN} = \mathcal{L}_{content} + 0.1 \mathcal{L}_{evaluation}
+  $$
 
-- **SORTN**: The loss here is $\mathcal{L}_{SORTN} = \mathcal{L}_{cGAN} + 100 \mathcal{L}_{1}$
+- **SORTN**: The loss here is 
+  $$
+  \mathcal{L}_{SORTN} = \mathcal{L}_{cGAN} + 100 \mathcal{L}_{1}
+  $$
 
   Here, $\mathcal{L}_{1}$ measures the difference between optical ground truth and the optical image generated from the TMC input.
 
@@ -109,5 +115,3 @@ As an alternative demonstration, NASA LRO public-domain imagery was tiled and su
 ## References
 
 - OGSRN: *Optical-guided super-resolution network for SAR image* (2022), [ScienceDirect](https://www.sciencedirect.com/science/article/pii/S1000936121003459)
-
->>>>>>> ebfad6c (README file)
